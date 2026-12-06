@@ -2,6 +2,7 @@
 import argparse
 import csv
 import json
+import re
 from pathlib import Path
 
 def clean(source, destination, delimiter=";", encoding="utf-8-sig"):
@@ -18,7 +19,7 @@ def clean(source, destination, delimiter=";", encoding="utf-8-sig"):
         seen, output = set(), []
         stats = dict(input=0, output=0, duplicates=0, blank=0, empty=0, neutralized=0)
         def safe(v):
-            if v and v[0] in "=+-@\t\r\n＝＋－＠":
+            if v and v[0] in "=+-@\t\r\n＝＋－＠" and not re.fullmatch(r"[+-][0-9]+(?:[.,][0-9]+)?", v):
                 stats["neutralized"] += 1
                 return "'" + v
             return v
