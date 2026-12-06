@@ -1,16 +1,18 @@
 # Protocolo de entrega — Data Express
 
-## Antes de contratar
-Confirmar formato, tamanho, codificação, colunas, regra de duplicidade (linha inteira ou chave), transformações, saída esperada e prazo. Solicitar amostra anonimizada por canal autorizado. Não prometer XLSX ou scripts Python prontos: avaliar separadamente.
+## Qualificar e cotar
 
-## Execução
-Preservar original; trabalhar em cópia; validar cabeçalho e número de colunas; executar regras aprovadas; registrar contagem de entrada e saída, descartes, campos vazios e exceções. Não preencher campos por suposição. Não carregar arquivos de clientes no repositório público.
+1. Confirme formato, quantidade de arquivos e linhas, saída esperada, colunas, regra de duplicidade, prazo e critério de aceite. Comece com uma amostra fictícia ou anonimizada pelo canal autorizado.
+2. Compare propostas ou preços públicos de escopo parecido. Registre link, data e se o valor é preço anunciado, orçamento ou contrato efetivo. Não use o mínimo da plataforma como média de mercado.
+3. Some horas de comunicação, produção, testes e revisão; estime taxas e custos. Se o preço competitivo ficar abaixo do piso, proponha um piloto menor. Confirme no formulário o valor da oferta, o total para o cliente e o prazo antes de enviar. Reconfira no painel após o envio.
+4. Defina por escrito o que entra, o que fica fora, quantas revisões estão incluídas, qual material o cliente fornece e quando começa a contar o prazo.
 
-## Aceite
-Entregar arquivo tratado e relatório de transformações; conferir contagens e amostra; verificar importação no sistema de destino quando acordado; obter aceite. Seguir regras de pagamento do marketplace quando aplicável.
+## Execução e aceite
 
-## Financeiro
-Registrar valor bruto, tarifas, custos, horas e pagamento efetivamente confirmado. Banco escolhido: Inter; abertura em andamento pelo titular. Integração pendente; não criar credenciais fictícias nem executar movimentações.
+- Comece após alinhar o escopo e confirmar o pagamento garantido, quando a contratação ocorrer por marketplace. Mantenha comunicação e pagamento no canal oficial da plataforma.
+- Preserve o original; trabalhe em cópia. Valide cabeçalho e colunas e registre contagens de entrada, saída, duplicatas, vazios e exceções. Não preencha campos por suposição nem carregue dados de clientes no GitHub público.
+- Entregue o arquivo tratado, o resumo das transformações e as pendências. Valide uma amostra e teste a importação se isso foi contratado. Registre o aceite.
 
-## Estado
-Protocolo documentado, nenhuma entrega comercial ou pagamento comprovado.
+## Controle financeiro
+
+Registre oferta, status, taxas, custos e horas. Diferencie orçamento, projeto aceito, pagamento garantido e valor efetivamente recebido. Para trabalho direto, confirme o meio de cobrança autorizado antes de assumir compromisso com o cliente. Não execute movimentações nem integre contas bancárias como parte da entrega.
