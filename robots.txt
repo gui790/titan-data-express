@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /docs/
+Sitemap: https://titan-data-express.onrender.com/sitemap.xml
