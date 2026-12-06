@@ -12,3 +12,5 @@ services:
         fromDatabase:
           name: titan-data-express-leads
           property: connectionString
+      - key: CRM_TOKEN
+        generateValue: true
