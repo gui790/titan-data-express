@@ -1,0 +1,6 @@
+SKU;Produto;Categoria;Preco
+ A001 ;Caderno;Papelaria;19,90
+A001;Caderno;Papelaria;19,90
+A002;Caneta;;4,50
+;;;
+A003;Agenda;Papelaria;29,90
