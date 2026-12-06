@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: titan-data-express-api
+    runtime: node
+    plan: free
+    region: oregon
+    branch: main
+    buildCommand: cd api && npm install --omit=dev
+    startCommand: cd api && npm start
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: titan-data-express-leads
+          property: connectionString
