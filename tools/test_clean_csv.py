@@ -28,5 +28,15 @@ class CleanerTests(unittest.TestCase):
                 clean(source, dest)
             self.assertFalse(dest.exists())
 
+    def test_numbers_and_formulas(self):
+        with tempfile.TemporaryDirectory() as folder:
+            source = Path(folder) / "input.csv"
+            dest = Path(folder) / "output.csv"
+            source.write_text("Valor;Nota\n-12,50;=1+1\n+150;@SUM(A1)\n", encoding="utf-8")
+            stats = clean(source, dest)
+            self.assertEqual(stats["neutralized"], 2)
+            with dest.open(encoding="utf-8-sig", newline="") as f:
+                self.assertEqual(list(csv.reader(f, delimiter=";")), [["Valor","Nota"],["-12,50","'=1+1"],["+150","'@SUM(A1)"]])
+
 if __name__ == "__main__":
     unittest.main()
